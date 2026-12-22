@@ -1,0 +1,375 @@
+{
+  "generated_at": "2026-12-22T16:02:38+0900",
+  "passed": 68,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "title is set",
+      "ok": true,
+      "detail": "Baton — Shift Handover"
+    },
+    {
+      "name": "first screen: Today's round",
+      "ok": true,
+      "detail": "Today’s round"
+    },
+    {
+      "name": "375px: no horizontal overflow (home)",
+      "ok": true,
+      "detail": "{'doc': 375, 'win': 375, 'view': 375, 'vclient': 375}"
+    },
+    {
+      "name": "touch targets >= 44px (home)",
+      "ok": true,
+      "detail": "5 controls"
+    },
+    {
+      "name": "handover empty state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "load sample asks first",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sample handover card is shown",
+      "ok": true,
+      "detail": "Boiler house — daily round"
+    },
+    {
+      "name": "sample card: one open item",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sample card: carried issue named",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sample card: closed this round",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round tab lists the open item from last shift",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "round in progress",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "finish disabled until every point is done",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "8 points on the starter sheet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "live feedback: below min",
+      "ok": true,
+      "detail": "Below min 0.5 bar by 0.1 bar. This will be logged for the next shift."
+    },
+    {
+      "name": "reading dialog shows the hint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "steam pressure row is flagged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "live feedback: in range",
+      "ok": true,
+      "detail": "In range (60–80 °C)."
+    },
+    {
+      "name": "live feedback: above max updates open issue",
+      "ok": true,
+      "detail": "Above max 220 °C by 16 °C. Updates the open issue."
+    },
+    {
+      "name": "open-issue note from yesterday is shown",
+      "ok": true,
+      "detail": "Open issue (since yesterday 20:12): 241 °C, above max 220 °C — “Still above 220. Kept on the watch list.”"
+    },
+    {
+      "name": "check dialog offers two choices",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "issue choice disables save until a note is typed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "save enabled once the note is typed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "finish enabled after all 8 points",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "progress line counts 3 flagged",
+      "ok": true,
+      "detail": "3 points flagged. Finish to hand over."
+    },
+    {
+      "name": "finish lands on the handover tab",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new card: 3 things need attention",
+      "ok": true,
+      "detail": "3 things need attention\n\nfor the next shift"
+    },
+    {
+      "name": "new card lists the 3 issues",
+      "ok": true,
+      "detail": "['Flue gas temperature', 'Steam pressure', 'Circulation pump']"
+    },
+    {
+      "name": "new card marks the new issues",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new card shows meaningful changes vs last round",
+      "ok": true,
+      "detail": "(1, 'Steam pressure\\n0.8 bar\\n→\\n0.4 bar\\n▼ 0.4\\ndown')"
+    },
+    {
+      "name": "stamp is on the new card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "375px: no horizontal overflow (card)",
+      "ok": true,
+      "detail": "{'doc': 375, 'win': 375, 'view': 375, 'vclient': 375}"
+    },
+    {
+      "name": "touch targets >= 44px (handover card)",
+      "ok": true,
+      "detail": "10 controls"
+    },
+    {
+      "name": "glance overlay opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "glance names the issues",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes the glance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "copied text starts with the handover header",
+      "ok": true,
+      "detail": "BATON HANDOVER · Boiler house — daily round\nTue 22 Dec 2026, 16:02\n\nNEEDS ATTENT"
+    },
+    {
+      "name": "copied text has NEEDS ATTENTION · 3 open",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "copied text has CHANGED SINCE LAST ROUND",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "copied text ends with COVERED 8 of 8",
+      "ok": true,
+      "detail": "Steam pressure: 0.8 bar → 0.4 bar (down 0.4)\n\nCOVERED 8 of 8"
+    },
+    {
+      "name": "toast confirms the copy",
+      "ok": true,
+      "detail": "Handover copied as text — paste it into your team chat."
+    },
+    {
+      "name": "share button responds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "resolve dialog opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "resolving drops the count to 2",
+      "ok": true,
+      "detail": "2 things need attention\n\nfor the next shift"
+    },
+    {
+      "name": "resolved item moves to Closed this round",
+      "ok": true,
+      "detail": "Steam pressure — Gauge re-seated, needle steady at 1.0 bar."
+    },
+    {
+      "name": "resolved item leaves Needs attention",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "history lists 4 handovers",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "past card opens with a Latest link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "past card has no Resolve buttons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "back to latest card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sheet tab lists 8 points",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "added point appears on the sheet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "delete asks first",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "point deleted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sheet renamed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preparer name saved",
+      "ok": true,
+      "detail": "{'preparer': 'Hae Yong', 'textSize': 'standard'}"
+    },
+    {
+      "name": "large text: no horizontal overflow (sheet)",
+      "ok": true,
+      "detail": "{'doc': 375, 'win': 375, 'view': 375, 'vclient': 375}"
+    },
+    {
+      "name": "large text: no horizontal overflow (card)",
+      "ok": true,
+      "detail": "{'doc': 375, 'win': 375, 'view': 375, 'vclient': 375}"
+    },
+    {
+      "name": "export downloads a Baton backup",
+      "ok": true,
+      "detail": "baton-backup-2026-12-22.json"
+    },
+    {
+      "name": "service worker is active",
+      "ok": true,
+      "detail": "activated"
+    },
+    {
+      "name": "offline reload still renders the app",
+      "ok": true,
+      "detail": "Today’s round"
+    },
+    {
+      "name": "offline reload kept the saved data",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors or console errors (mobile)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: side panel is visible",
+      "ok": true,
+      "detail": "{'x': 762, 'y': 157.140625, 'width': 400, 'height': 585.71875}"
+    },
+    {
+      "name": "desktop: app sits in a phone-width frame",
+      "ok": true,
+      "detail": "{'x': 278, 'y': 24, 'width': 412, 'height': 852}"
+    },
+    {
+      "name": "desktop: side-panel sample button lands on the handover card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: side panel hides below 1060px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors or console errors (desktop)",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "screenshots": [
+    "01_round_home.png",
+    "02_handover_empty.png",
+    "03_confirm_load_sample.png",
+    "04_handover_card_sample.png",
+    "05_handover_card_sample_bottom.png",
+    "06_round_home_open_items.png",
+    "07_round_started.png",
+    "08_reading_below_min.png",
+    "08b_reading_updates_open_issue.png",
+    "09_check_dialog.png",
+    "10_round_all_checked.png",
+    "11_handover_card_new.png",
+    "12_handover_card_new_bottom.png",
+    "13_show_to_next_shift.png",
+    "14_copy_toast.png",
+    "15_resolve_dialog.png",
+    "16_past_handovers.png",
+    "17_past_handover_card.png",
+    "18_sheet.png",
+    "19_point_edit_dialog.png",
+    "20_large_text_sheet.png",
+    "21_large_text_card.png",
+    "22_offline_reload.png",
+    "30_desktop_home.png",
+    "31_desktop_handover.png",
+    "32_desktop_narrow.png"
+  ]
+}

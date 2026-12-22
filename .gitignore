@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+deliverables/_backup_check.json
+
+# internal submission working notes (not part of the public project)
+DEVPOST_DRAFT.md
+docs/RULES_VERIFICATION.md
+docs/SUBMISSION_CHECKLIST.md
+
+# internal working notes
+DEVPOST_FIELDS.md
