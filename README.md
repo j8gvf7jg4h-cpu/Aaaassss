@@ -11,7 +11,7 @@ All code and assets were written during the hackathon's building window (22 Dece
 
 | What | Where |
 |---|---|
-| Live app | _deployed URL — added when the hackathon entry is submitted_ |
+| Live app | https://baton-shift-handover.netlify.app/ |
 | Source | this repository, MIT (`LICENSE`) |
 | Demo video | [Baton — the shift handover, in twenty seconds (2:30)](https://youtu.be/JMDM9I8MoPo) |
 
