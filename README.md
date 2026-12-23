@@ -179,4 +179,5 @@ project (from the kinds of checks done on a small boiler house), not copied from
 
 ## Licence
 
-MIT — see `LICENSE`. No third-party code, fonts, images or data are included.
+MIT — see `LICENSE`. No third-party code, fonts, images or data are included. The app icons were
+pre-generated with Pillow (a build-time tool only, used under its own HPND licence; not shipped in the app).
